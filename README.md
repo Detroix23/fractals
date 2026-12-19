@@ -12,14 +12,18 @@ There are different types:
 
 **Divergence** based fractals: we study the speed of a recursive sequence
 - Mandelbrot
+
 ![Mandelbrot set with settings panel.](resources/images/Mandelbroot-HSV-1.png)
 - Julia
+
 ![Zoomed in particular Julia set.](resources/images/Julia-HSV-1.png)
 
 **Root** based fractals: we try to find root or specified values.
 - Newton
+
 ![3 petal Newton fractal](resources/images/Newton1.png)
 - Complex functions
+
 ![Degree 3 complex roots](resources/images/Roots1.png)
 
 
