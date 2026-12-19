@@ -1,4 +1,4 @@
-# Gemini Code Assistant Report
+# Agents instructions set.
 
 ## Project Overview
 
